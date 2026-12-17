@@ -27,8 +27,6 @@
 - [Getting Started](#-getting-started)
 - [Making a Prediction](#-making-a-prediction)
 - [Project Documents](#-project-documents)
-- [Team](#-team)
-- [Limitations and Notes](#-limitations-and-notes)
 - [Future Improvements](#-future-improvements)
 - [References](#-references)
 
@@ -213,29 +211,6 @@ predict_the_image(loaded_gs_model, "/path/to/your/food_image.jpg")
 | `Food_ITEM_Detection.pptx` | Project presentation covering the overview, problem, objectives, methodology, timeline, and conclusion |
 | `Food_Vision_Big_Data_1_(1).ipynb` | Notebook containing the dataset pipeline, model training, fine-tuning, evaluation, and prediction code |
 
-## 👥 Team
-
-**Supervisor:** Engr. Muhammad Waqar Hassan
-
-| Team member | Student ID |
-|---|---|
-| Syeda Baneen Zahra Ali | BIET-F21-027 |
-| Syeda Noor-E-Sehar Ali | BIET-F21-051 |
-| Fiza Rashid | BIET-F21-063 |
-| Aroob Amir | BIET-F21-065 |
-
-**Department:** Information Engineering Technology  
-**Institution:** Superior University, Lahore, Pakistan  
-**Project proposal date:** October 2023
-
-## ⚠️ Limitations and Notes
-
-- The repository contains the notebook and project documents; it does not include a ready-to-use trained model file.
-- The notebook's model-saving paths point to Google Drive and may need to be changed for local execution.
-- The prediction function expects a compatible trained model and an accessible image file.
-- The recorded notebook metrics do not verify the report's claim of greater than 96% accuracy.
-- The notebook's validation split is used during training and feature-extraction evaluation. A separate final test-set evaluation should be performed before making strong performance claims.
-- This is an academic image-classification project; it is not a production-ready food recognition or nutritional analysis service.
 
 ## 🔮 Future Improvements
 
@@ -260,6 +235,5 @@ The project documents cite work on Food-101, residual learning, transfer learnin
 <div align="center">
 
 **Food Item Detection Using Deep Learning**  
-*Superior University · Information Engineering Technology*
 
 </div>
